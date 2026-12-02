@@ -634,15 +634,16 @@ WTO姐妹會,#genre#
 第3549集 各國人的有趣習慣!! 背後竟有這種原因?!,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003549M001
 第3550集 這些國家竟有致命吸引力?! 保證回國染上相思病?!,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003550M001
 第3551集 台灣芒果竟成歐洲水餃 各國傳統規矩能接受創新挑戰嗎?,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003551M001
-第3552集,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003552M001
-第3553集,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003553M001
-第3554集,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003554M001
-第3555集,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003555M001
-第3556集,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003556M001
-第3557集,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003557M001
-第3558集,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003558M001
-第3559集,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003559M001
+第3552集 各國人對尺寸的驚人執著!! 越大越好還是越小越迷人?!,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003552M001
+第3553集 台灣人愛用食物道歉... 意外釣出各國奇特道歉法?!,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003553M001
+第3554集 旅行別只鎖定大城市 隱藏版寶藏城市更有魅力,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003554M001
+第3555集 台灣超市推出暖心服務 孩童專區藏免費驚喜!!,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003555M001
+第3556集 台灣人血液裡都流著諧音梗!! 竟成外國人來台必學技能?!,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003556M001
+第3557集 揭密各國人的隱形心機 完美都是算計過的?!,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003557M001
+第3558集 身在福中不知福!! 出國才懂台灣有多好,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003558M001
+第3559集 全球物價狂飆荷包大失血?! 各國撿便宜攻略大公開!!,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003559M001
 Yes娛樂,#genre#
+《兩京十五日》熱播帶火於謙祠，墓前現止咳片，館方回應,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86878-000000M001
 BTS有望來台北開唱專家說話了 金曲團隊開唱嘉賓驚爆「是黃仁勳」,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86873-000000M001
 網傳炒股虧上億引熱議，胡海泉回應：我平時並不炒股,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86861-000000M001
 劉浩存被指揮包阻擋私生拍攝，工作室發聲還原現場,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86860-000000M001
@@ -658,9 +659,6 @@ BTS有望來台北開唱專家說話了 金曲團隊開唱嘉賓驚爆「是黃�
 王菲母女三人首度合唱《愛笑的天使》，李嫣音色酷似王菲,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86784-000000M001
 余文樂自曝長期高壓誘發恐慌症，軀體化反應劇烈一度無法開車,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86782-000000M001
 舒淇金馬禮服被讚爆優雅又大方 入圍十項依舊沒自信 親吐原因了,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86778-000000M001
-馬天宇聊原生家庭失控落淚，童年為幾塊疫苗錢遭奶奶重責,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86777-000000M001
-孫儷家狗狗芒果獲評最醜第一名，自嘲不知該笑還是哭,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86776-000000M001
-劉德華親口證實兩則舊傳聞，藏床底粉絲、呼市開唱都是真的,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86775-000000M001
 三十而已,#genre#
 第1集,http://localhost:5000/ofiii123/index.m3u8?episode_id=vod43738-000001M001
 第2集,http://localhost:5000/ofiii123/index.m3u8?episode_id=vod43738-000002M001
@@ -1835,7 +1833,6 @@ Clevatess Ⅱ-魔獸之王與虛假的勇者傳承-,http://localhost:5000/ofiii9
 第714集 曾經賭掉回家機票 他翻身成台灣刈包王,http://localhost:5000/ofiii235/index.m3u8?episode_id=vod11030-000714M001
 第715集 台南露天餐桌 一天烤5小時 廟口燒烤攤夯,http://localhost:5000/ofiii235/index.m3u8?episode_id=vod11030-000715M001
 台灣向前行,#genre#
-第340集 綠營備戰黃金週！藍營押寶藍白合？封關民調不同調！沈伯洋還有得拚？,http://localhost:5000/ofiii210/index.m3u8?episode_id=vod79237-000340M001
 第341集 拿選票討公道！萬安得罪正藍軍？棒流超越洋流？張啓楷一泡而紅？,http://localhost:5000/ofiii210/index.m3u8?episode_id=vod79237-000341M001
 第342集 雙北藍綠肉搏戰！沈蔣同台比人氣！嘲諷手語不下車？藍白還要再嘴秋？,http://localhost:5000/ofiii210/index.m3u8?episode_id=vod79237-000342M001
 第343集 全明星陣容！綠營台中大會師！ 家長跪市長！蔣萬安滿臉豆花？,http://localhost:5000/ofiii210/index.m3u8?episode_id=vod79237-000343M001
@@ -1845,6 +1842,7 @@ Clevatess Ⅱ-魔獸之王與虛假的勇者傳承-,http://localhost:5000/ofiii9
 第347集 撲馬合體蔡實實！小水滴笑中帶淚？沈伯洋全力催票！27日全市大車掃！,http://localhost:5000/ofiii210/index.m3u8?episode_id=vod79237-000347M001
 第348集 藍天變綠地！何欣純翻轉台中！ 洋流不會散！沈伯洋任重道遠！,http://localhost:5000/ofiii210/index.m3u8?episode_id=vod79237-000348M001
 第349集 洋流再聚情不散！沈伯洋下一戰？藍營失守六縣市！檢討了個寂寞？,http://localhost:5000/ofiii210/index.m3u8?episode_id=vod79237-000349M001
+第350集 參選挑戰萬美玲！于北辰豁出去了？議會受制民眾黨？藍營恐被牽著走？,http://localhost:5000/ofiii210/index.m3u8?episode_id=vod79237-000350M001
 台灣啟示錄,#genre#
 第1527集 逆子為10萬「喊殺父母」卻淪白骨險成懸案？！邢府千歲顯靈「連給九聖筊」指示兇手揭人倫悲劇！,http://localhost:5000/ofiii133/index.m3u8?episode_id=vod11071-001527M001
 第1528集 白沙屯媽祖吸50萬香燈腳齊喊「進喔」！遇信眾擋轎「360度連三次大迴轉」超有個性不讓鑽轎底？！轎班大哥揭媽祖親指路線來自轎桿神秘力量？,http://localhost:5000/ofiii133/index.m3u8?episode_id=vod11071-001528M001
@@ -2037,7 +2035,6 @@ Clevatess Ⅱ-魔獸之王與虛假的勇者傳承-,http://localhost:5000/ofiii9
 第102集 鴨博士的冰火滷味,http://localhost:5000/ofiii245/index.m3u8?episode_id=vod43534-010102M001
 第103集 阿達仔ㄟ奶凍捲,http://localhost:5000/ofiii245/index.m3u8?episode_id=vod43534-010103M001
 台灣最前線,#genre#
-第423集 展現親和力！撲馬勤走地方場場爆滿！兒虐.基泰無交代！蔣主打安心超諷刺？,http://localhost:5000/ofiii209/index.m3u8?episode_id=vod79238-000423M001
 第424集 洋流慧聚爆場！川伯尬場早收攤？沈蘇率綠雙北隊！賴助講掀高潮！柯沒說挺蔣？藍委轟沈人渣敗票？,http://localhost:5000/ofiii209/index.m3u8?episode_id=vod79238-000424M001
 第425集 陪白車掃也冷清？蔣明陪藍小雞！蔣車掃亂象！車禍＋塞車惹民怨？沈加開直播談政策！人數創新高！,http://localhost:5000/ofiii209/index.m3u8?episode_id=vod79238-000425M001
 第426集 小水滴匯聚！沈車掃比蔣更多人？秦慧珠拒再握手？藍不滿蔣偏心？蔣算數學自爆？沈直播傳授秘訣？,http://localhost:5000/ofiii209/index.m3u8?episode_id=vod79238-000426M001
@@ -2047,6 +2044,7 @@ Clevatess Ⅱ-魔獸之王與虛假的勇者傳承-,http://localhost:5000/ofiii9
 第430集 雖敗猶榮！沈伯洋溫情謝小水滴！選贏卻重傷？洋流逼退蔣2028路？何欣純台中翻轉！盧秀燕曝危機？,http://localhost:5000/ofiii209/index.m3u8?episode_id=vod79238-000430M001
 第431集 縣市版圖大洗牌！洋流連動2028？雲林拚戰到最後！花蓮傅家跌跤？民眾黨野心大開？蔣藍白合後果？,http://localhost:5000/ofiii209/index.m3u8?episode_id=vod79238-000431M001
 第432集 撲馬洋流立大功！藍綠縣市版圖洗牌！藍大敗選後逼宮鄭？蔣盧總統夢碎？,http://localhost:5000/ofiii209/index.m3u8?episode_id=vod79238-000432M001
+第433集 撲馬選後重返關渡宮！洋流精神延續！雲花驗票怪事多！藍合白血虧還要讓？,http://localhost:5000/ofiii209/index.m3u8?episode_id=vod79238-000433M001
 台灣真善美,#genre#
 第563集 有機村泥火山豆腐,http://localhost:5000/ofiii241/index.m3u8?episode_id=vod14686-000563M001
 第564集 古法日曬的蓮藕粉,http://localhost:5000/ofiii241/index.m3u8?episode_id=vod14686-000564M001
@@ -3127,7 +3125,7 @@ TVSP,http://localhost:5000/ofiii162/index.m3u8?episode_id=vod62481-019001M001
 第1042集 乃哥慘遭兩隊聯手欺負！卑微到最後忍不住哭了！,http://localhost:5000/ofiii135/index.m3u8?episode_id=vod10807-001042M001
 第1043集 巫苡萱提示日本人物，張立東滿腦子AV女優！,http://localhost:5000/ofiii135/index.m3u8?episode_id=vod10807-001043M001
 第1044集 乃哥讀唇語讀出大尺度，當場喊話這個不能翻！,http://localhost:5000/ofiii135/index.m3u8?episode_id=vod10807-001044M001
-第1045集 凱希演技差點逼瘋乃哥！當場跳出來急喊暫停！,http://localhost:5000/ofiii135/index.m3u8?episode_id=vod10807-001045M001
+第1045集 凱希突襲提出親密邀請～乃哥謹慎應對不失分寸！,http://localhost:5000/ofiii135/index.m3u8?episode_id=vod10807-001045M001
 女神蒙上眼,#genre#
 第1集,http://localhost:5000/ofiii122/index.m3u8?episode_id=vod84108-000001M001
 第2集,http://localhost:5000/ofiii122/index.m3u8?episode_id=vod84108-000002M001
@@ -3614,31 +3612,31 @@ TVSP,http://localhost:5000/ofiii162/index.m3u8?episode_id=vod62481-019001M001
 第62集 樹海的鐮鼬(完),http://localhost:5000/ofiii175/index.m3u8?episode_id=vod8844-000062M001
 手術的順序,http://localhost:5000/ofiii175/index.m3u8?episode_id=vod8844-009001M001
 我們這一家,#genre#
-第1集 不是這個意思啦,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000001M001
-第2集 早知道就不說了,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000002M001
-第3集 真是夠了,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000003M001
-第4集 吐司邊的吃法,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000004M001
-第5集 一家和樂...？,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000005M001
-第6集 媽媽視力模糊？,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000006M001
-第7集 又是媽媽幹的好事吧,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000007M001
-第8集 媽媽的亞洲風味渡假勝地,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000008M001
-第9集 橘子，不再當人？,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000009M001
-第10集 媽媽就是丟不掉,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000010M001
-第11集 媽媽出現了,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000011M001
-第12集 媽媽的減肥作戰,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000012M001
-第13集 媽媽的危機力量,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000013M001
-第14集 法國式媽媽,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000014M001
-第15集 媽媽的冰塊戰爭,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000015M001
-第16集 柚子在泳池裡...,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000016M001
-第17集 媽媽穿著泳裝...,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000017M001
-第18集 媽媽的愛的教育,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000018M001
-第19集 媽媽的走路方式,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000019M001
-第20集 斷電器跳掉了,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000020M001
-第21集 理想與現實,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000021M001
-第22集 媽媽的差遣方法,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000022M001
-第23集 不一樣的爸爸,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000023M001
+第1集 不是這個意思啦/可別嚇到了唷,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000001M001
+第2集 早知道就不說了/馬上給我回來,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000002M001
+第3集 真是夠了/爸爸，哈…哈…,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000003M001
+第4集 吐司邊的吃法/媽媽的正義感,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000004M001
+第5集 一家和樂…?/到期的那個…,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000005M001
+第6集 媽媽視力模糊?/一點也不細心,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000006M001
+第7集 又是媽媽幹的好事吧/爸爸喜歡那個,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000007M001
+第8集 媽媽的亞洲風味渡假勝地/吉剛同學,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000008M001
+第9集 橘子，不再當人？/柚子，還是老樣子？,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000009M001
+第10集 媽媽就是丟不掉/柚子是納豆奉行官,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000010M001
+第11集 媽媽出現了/媽媽的用詞,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000011M001
+第12集 媽媽的減肥作戰/橘子接受採訪,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000012M001
+第13集 媽媽的危機力量/我們這一家的秘密,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000013M001
+第14集 法國式媽媽/仲夏之夜…,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000014M001
+第15集 媽媽的冰塊戰爭/媽媽剪那個,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000015M001
+第16集 柚子在泳池裡…/烤雞肉串之謎,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000016M001
+第17集 媽媽穿著泳裝…/媽媽的料理理由,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000017M001
+第18集 媽媽的愛的教育/朋友家,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000018M001
+第19集 媽媽的走路方式/陽台上的怪異事件,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000019M001
+第20集 斷電器跳掉了/媽媽旋轉起舞,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000020M001
+第21集 理想與現實/媽媽的咒語,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000021M001
+第22集 媽媽的差遣方法/再體貼一點,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000022M001
+第23集 不一樣的爸爸/憧憬中的姊姊,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000023M001
 第24集 熊研的園遊會,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000024M001
-第25集 波霸姊姊,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000025M001
+第25集 波霸姊姊/媽媽的耳朵很敏感,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000025M001
 第26集 柚子穿著睡褲,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000026M001
 第27集 衛星導航來了/媽媽，那個在哪裡？,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000027M001
 第28集 媽媽的一舉三得,http://localhost:5000/ofiii166/index.m3u8?episode_id=vod8835-000028M001
@@ -3865,25 +3863,24 @@ TVSP,http://localhost:5000/ofiii162/index.m3u8?episode_id=vod62481-019001M001
 第99集,http://localhost:5000/ofiii199/index.m3u8?episode_id=vod11066-000099M001
 第100集,http://localhost:5000/ofiii199/index.m3u8?episode_id=vod11066-000100M001
 掏掏新聞,#genre#
-大雲時堂-第332集,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod51575-000332M001
-2026大車拚-第47集 發酵太早 洋流已退潮？沈富雄：沈伯洋選不上！,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod83720-000047M001
-健康紅燈區-第9集 別再傻傻等洗腎，免洗腎之父幫你逆轉腎功能,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod86039-000009M001
-大大平評理-第454集 黃仁勳下台 AI融資斷頭？國安基金出手 台股能止崩？,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod69896-000454M001
+健康紅燈區-第2集 更年期補對年輕8歲？醫師破解7大迷思｜停經前5年是關鍵期！,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod86039-000002M001
 大大平評理-第455集 三巨頭峰會非雅爾達2.0？歐洲最破防 台灣遭邊緣化？,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod69896-000455M001
 大雲時堂-第331集 後慈湖神秘面紗揭密,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod51575-000331M001
 政治琳龍SAY-第100集 普發兩萬表決 綠委敢投反對票嗎?,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod70083-000100M001
-健康紅燈區-第2集 更年期補對年輕8歲？醫師破解7大迷思｜停經前5年是關鍵期！,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod86039-000002M001
 大大平評理-第453集 升息.美元走強.AI崩盤！ 黃金跳水跌破3500？,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod69896-000453M001
 健康大錢線-第7集 洗腦防失智+失智症+阿茲海默新藥,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod79599-000007M001
 【52直播間｜黃揚明】-第136集,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod69643-010136M001
 大雲時堂-第335集 第二次機會開啟的新人生,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod51575-000335M001
+大大平評理-第454集 黃仁勳下台 AI融資斷頭？國安基金出手 台股能止崩？,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod69896-000454M001
 健康大錢線-第18集 季匡華醫師-與癌共存 + 徐子恆醫師-五十肩,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod79599-000018M001
-【52直播間｜歷史哥】-第130集,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod69643-020130M001
+【52直播間｜歷史哥】-第130集 黃仁勳復職全球股價亂！神州24號首見巴國組員！珠海航展即將登場！,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod69643-020130M001
 健康大錢線-第6集 日常防癌與代謝減重與肌少症,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod79599-000006M001
 幸福空間-第122集 客變22坪新美式 自住出租舒適宅,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod70063-000122M001
 2026大車拚-第46集 蔣萬安堅拒水庫架光電板！沈伯洋連表態都不敢！,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod83720-000046M001
 健康紅燈區-第3集 男人最在意的秘密 陰莖資大術先熱議,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod86039-000003M001
 幸福空間-第21集 第二十一集,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod70063-000021M001
+2026大車拚-第47集 發酵太早 洋流已退潮？沈富雄：沈伯洋選不上！,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod83720-000047M001
+健康紅燈區-第9集 別再傻傻等洗腎，免洗腎之父幫你逆轉腎功能,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod86039-000009M001
 放鬆的爵士午後,#genre#
 【咖啡館爵士樂】,http://localhost:5000/ofiii252/index.m3u8?episode_id=vod73052-000001M001
 【咖啡館爵士樂-動態版】,http://localhost:5000/ofiii252/index.m3u8?episode_id=vod73052-000002M001
@@ -4871,6 +4868,7 @@ TVSP,http://localhost:5000/ofiii162/index.m3u8?episode_id=vod62481-019001M001
 第262集 兩裸屍丟橋、溪州白骨案,http://localhost:5000/ofiii134/index.m3u8?episode_id=vod44861-000262M001
 第263集 豬籠捆父女、譏笑窮燒死、偷情白骨劫,http://localhost:5000/ofiii134/index.m3u8?episode_id=vod44861-000263M001
 泰可愛旋風,#genre#
+泰國文化節- Volvo Supakit 專訪,http://localhost:5000/ofiii89/index.m3u8?episode_id=vod39966-001350M001
 泰劇《Pls Love 可以愛你嗎》 LenaMiu 專訪,http://localhost:5000/ofiii89/index.m3u8?episode_id=vod39966-001349M001
 泰國文化節- SAINT 黃明明專訪,http://localhost:5000/ofiii89/index.m3u8?episode_id=vod39966-001347M001
 LiTV泰國文化節-TAN、ARMY、FOCUS 專訪,http://localhost:5000/ofiii89/index.m3u8?episode_id=vod39966-001343M001
@@ -4970,7 +4968,6 @@ GMMTV FANDAY - JuniorMark&BounPrem聯訪完整版,http://localhost:5000/ofiii89/
 泰劇《上癮》 MacAugust專訪,http://localhost:5000/ofiii89/index.m3u8?episode_id=vod39966-000816M001
 泰劇《佳期如許》 Great、Inn聯訪,http://localhost:5000/ofiii89/index.m3u8?episode_id=vod39966-000810M001
 泰國新生代搖滾樂團Tilly Birds專訪,http://localhost:5000/ofiii89/index.m3u8?episode_id=vod39966-000809M001
-泰劇《B.Friend》主演專訪 - SAND,CHICHA,GAIL,NAM,http://localhost:5000/ofiii89/index.m3u8?episode_id=vod39966-000789M001
 溢起趣打卡,#genre#
 第1集 印度 北北印 從喀什米爾發現大不同的印度,http://localhost:5000/ofiii244/index.m3u8?episode_id=vod71092-000001M001
 第2集 印度 風情萬種的列城公路,http://localhost:5000/ofiii244/index.m3u8?episode_id=vod71092-000002M001
@@ -5663,18 +5660,14 @@ ECO L!VE CONCERT 少女時代 太妍,http://localhost:5000/ofiii91/index.m3u8?ep
 秘境不思溢4-第15集 日本：前往日本海的秘境 體驗不同的海岸風情,http://localhost:5000/ofiii248/index.m3u8?episode_id=vod20116-040015M001
 秘境不思溢4-第16集 日本：日本美食之都大阪 體驗茶道文化,http://localhost:5000/ofiii248/index.m3u8?episode_id=vod20116-040016M001
 空中英語教室HD頻道,#genre#
-空中英語教室-第1201集 Is Regifting Rude or Thoughtful?  轉送禮物：失禮還是貼心？（上）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34440-261201M001
-Info Cloud-第1106集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34558-241106M001
-大家說英語-第1201集 Sit and Stay!   坐下，別動！（上）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261201M001
-Calendar Phrase-第701集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34548-200701M001
-空中英語教室-第1127集 The Usefulness of Hard Times  艱難時刻的價值,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34440-261127M001
-大家說英語-第1128集 Saturday Review本週課程複習,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261128M001
 空中英語教室-第1130集 Fluffy Friends Ease Flying Fears  毛夥伴讓你搭機不恐懼,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34440-261130M001
-大家說英語-第1130集 How Do People Get Around a City?   人們如何來往市區各地？,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261130M001
-空中英語教室-第1202集 Is Regifting Rude or Thoughtful?  轉送禮物：失禮還是貼心？（下）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34440-261202M001
 Info Cloud-第1107集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34558-241107M001
-大家說英語-第1202集 Sit and Stay!   坐下，別動！（下）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261202M001
+大家說英語-第1130集 How Do People Get Around a City?   人們如何來往市區各地？,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261130M001
 Calendar Phrase-第702集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34548-200702M001
+空中英語教室-第1201集 Is Regifting Rude or Thoughtful?  轉送禮物：失禮還是貼心？（上）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34440-261201M001
+大家說英語-第1201集 Sit and Stay!   坐下，別動！（上）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261201M001
+空中英語教室-第1202集 Is Regifting Rude or Thoughtful?  轉送禮物：失禮還是貼心？（下）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34440-261202M001
+大家說英語-第1202集 Sit and Stay!   坐下，別動！（下）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261202M001
 空中英語教室-第1203集 Celebrate the Season in Vancouver British Columbia  在溫哥華過聖誕（上）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34440-261203M001
 Info Cloud-第1108集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34558-241108M001
 大家說英語-第1203集 Saint Nicholas: A Very Kind Man  聖尼古拉：一位非常慈善的人（上）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261203M001
@@ -5692,16 +5685,20 @@ Calendar Phrase-第708集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vo
 Info Cloud-第1113集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34558-241113M001
 大家說英語-第1207集 Warm Clothes for Winter  冬日保暖衣物（上）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261207M001
 Calendar Phrase-第709集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34548-200709M001
+空中英語教室-第1208集 Declutter Your Digital World  數位斷捨離（上）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34440-261208M001
+Info Cloud-第1114集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34558-241114M001
+大家說英語-第1208集 Warm Clothes for Winter  冬日保暖衣物（下）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261208M001
+Calendar Phrase-第710集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34548-200710M001
 第1財經,#genre#
-鉅亨加密世界-第239集 比特幣完美抄底時機？ETF持續撤資，反彈還是陷阱？,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod50513-000239M001
-財經皓角-第305集 通膨風暴再起 美股怕什麼？,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod40896-000305M001
 鉅亨加密世界-第240集 聯準會決議撞上科技巨頭財報！超級變盤週？！,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod50513-000240M001
-財經皓角-第306集 本益比再創低 AI估值去化完了嗎？,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod40896-000306M001
+財經皓角-第305集 通膨風暴再起 美股怕什麼？,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod40896-000305M001
 鉅亨加密世界-第241集 幣安遭駭63億美元！比特幣跌破8萬，黑天鵝竟是抄底訊號？,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod50513-000241M001
-財經皓角-第307集 AI資料中心大delay 這次是泡沫破滅還是回調？,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod40896-000307M001
+財經皓角-第306集 本益比再創低 AI估值去化完了嗎？,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod40896-000306M001
 鉅亨加密世界-第242集 Anthropic IPO 能翻轉跌勢？看懂多空比與 CVD！,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod50513-000242M001
-財經皓角-第308集 輝達風暴 利空出盡了嗎？,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod40896-000308M001
+財經皓角-第307集 AI資料中心大delay 這次是泡沫破滅還是回調？,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod40896-000307M001
 鉅亨加密世界-第243集 大戶正在布局什麼？從大額掛單與 CME 持倉報告揭開市場資金動向！,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod50513-000243M001
+財經皓角-第308集 輝達風暴 利空出盡了嗎？,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod40896-000308M001
+鉅亨加密世界-第244集 從盲目交易到系統化交易？深入解析加密貨幣的交易邏輯！,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod50513-000244M001
 財經皓角-第309集 融資斷頭大逃殺 政府救市能解流動性問題？！,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod40896-000309M001
 第一神拳,#genre#
 第一神拳-第1集 The First Step,http://localhost:5000/ofiii163/index.m3u8?episode_id=vod47434-010001M001
