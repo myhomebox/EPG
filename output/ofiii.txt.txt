@@ -648,8 +648,10 @@ WTO姐妹會,#genre#
 第3562集 不能剃鬍子?! 狂吃青蛙腿?! 各國超獵奇節慶,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003562M001
 第3563集 打到骨折的好康優惠 出國做這件事超划算?!,http://localhost:5000/ofiii129/index.m3u8?episode_id=vod9985-003563M001
 Yes娛樂,#genre#
+殿堂級歌後陳淑樺退圈 28 年首露面，銀髮禮佛擊碎傳聞,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86953-000000M001
+劉宇寧酒店健身房遭私生偷拍，直播怒斥對方 “變態”,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86951-000000M001
+AI 造謠氾濫！多位韓女星接連遭假圖假影片惡意抹黑,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86946-000000M001
 「幼幼台姐姐始祖」竟然是超美的她 曝光對13歲正妹女兒超嚴格管教方式,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86924-000000M001
-42歲韓星李多海升級當媽！首曬一家三口合照，潘瑋柏現身點贊,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86917-000000M001
 謝娜港風街拍捲入 AI 融圖爭議，遭原圖博主維權，攝影師致歉下架圖片,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86916-000000M001
 演員楊洋按要求表演被指 “職場性騷擾”，楊洋方發律師聲明：已取證,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86915-000000M001
 等了 10 年！《信號2》重啟，安宰弘入局，趙震雄鏡頭全刪減,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86907-000000M001
@@ -661,8 +663,6 @@ Yes娛樂,#genre#
 池昌旭、金智媛深夜挽手照瘋傳，公司否認，網友揪 AI 破綻,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86879-000000M001
 《兩京十五日》熱播帶火於謙祠，墓前現止咳片，館方回應,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86878-000000M001
 BTS有望來台北開唱專家說話了 金曲團隊開唱嘉賓驚爆「是黃仁勳」,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86873-000000M001
-網傳炒股虧上億引熱議，胡海泉回應：我平時並不炒股,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86861-000000M001
-劉浩存被指揮包阻擋私生拍攝，工作室發聲還原現場,http://localhost:5000/ofiii47/index.m3u8?episode_id=vod86860-000000M001
 三十而已,#genre#
 第1集,http://localhost:5000/ofiii123/index.m3u8?episode_id=vod43738-000001M001
 第2集,http://localhost:5000/ofiii123/index.m3u8?episode_id=vod43738-000002M001
@@ -1837,7 +1837,6 @@ Clevatess Ⅱ-魔獸之王與虛假的勇者傳承-,http://localhost:5000/ofiii9
 第717集 活海鮮現抓現煮 生米細熬 鮮味濃粥暖脾胃,http://localhost:5000/ofiii235/index.m3u8?episode_id=vod11030-000717M001
 第718集 艋舺不敗記憶 「台北最強炒牛肉」飄香80年,http://localhost:5000/ofiii235/index.m3u8?episode_id=vod11030-000718M001
 台灣向前行,#genre#
-第344集 撲馬寵粉直播！選前之夜有驚喜？車掃頻頻出包？蔣陣營手腳亂了？,http://localhost:5000/ofiii210/index.m3u8?episode_id=vod79237-000344M001
 第345集 沈伯洋力拚陸戰！萬安車掃又出包？選戰吹起數學風？撲馬聯誼成鬼牌？,http://localhost:5000/ofiii210/index.m3u8?episode_id=vod79237-000345M001
 第346集 藍綠車掃總動員！差點短兵相接！撲馬停辦選前夜！蔣萬安學不學？,http://localhost:5000/ofiii210/index.m3u8?episode_id=vod79237-000346M001
 第347集 撲馬合體蔡實實！小水滴笑中帶淚？沈伯洋全力催票！27日全市大車掃！,http://localhost:5000/ofiii210/index.m3u8?episode_id=vod79237-000347M001
@@ -1847,6 +1846,7 @@ Clevatess Ⅱ-魔獸之王與虛假的勇者傳承-,http://localhost:5000/ofiii9
 第351集 王妃痛宰佀廣洋！韓國媒體也驚豔！坦承敗選不下台？鄭麗文怪東怪西？,http://localhost:5000/ofiii210/index.m3u8?episode_id=vod79237-000351M001
 第352集 沈伯洋回歸立院！率先爆破馬文君！連署逼宮鄭麗文？藍內鬥浮上檯面？,http://localhost:5000/ofiii210/index.m3u8?episode_id=vod79237-000352M001
 第353集,http://localhost:5000/ofiii210/index.m3u8?episode_id=vod79237-000353M001
+第354集,http://localhost:5000/ofiii210/index.m3u8?episode_id=vod79237-000354M001
 台灣啟示錄,#genre#
 第1531集 準新郎缺錢結婚「在4地放炸彈勒索600萬」驚炸死防暴警察！現場留紙條「炸彈勿動」法官判免死：歹徒無殺人意圖,http://localhost:5000/ofiii133/index.m3u8?episode_id=vod11071-001531M001
 第1532集 國中生遭綁157天「囚禁三坪黑密室五個多月」！惡徒勒贖2500萬「寄狗頭+斷指」家屬嚇到癱軟椅子...警察竟是幕後藏鏡人？,http://localhost:5000/ofiii133/index.m3u8?episode_id=vod11071-001532M001
@@ -2039,7 +2039,6 @@ Clevatess Ⅱ-魔獸之王與虛假的勇者傳承-,http://localhost:5000/ofiii9
 第102集 鴨博士的冰火滷味,http://localhost:5000/ofiii245/index.m3u8?episode_id=vod43534-010102M001
 第103集 阿達仔ㄟ奶凍捲,http://localhost:5000/ofiii245/index.m3u8?episode_id=vod43534-010103M001
 台灣最前線,#genre#
-第428集 沈合體小英直播！市民之夜驚喜！傳承？沈搭小英流量衝全球第三！沈取消選前夜！蔣搶場地設陷阱？,http://localhost:5000/ofiii209/index.m3u8?episode_id=vod79238-000428M001
 第429集 有洋蔥！沈市民之夜直播流量爆！沈車掃遍地開花！空拍畫面震撼！蔣造勢人氣？ 賴＋賈董現身挺沈！,http://localhost:5000/ofiii209/index.m3u8?episode_id=vod79238-000429M001
 第430集 雖敗猶榮！沈伯洋溫情謝小水滴！選贏卻重傷？洋流逼退蔣2028路？何欣純台中翻轉！盧秀燕曝危機？,http://localhost:5000/ofiii209/index.m3u8?episode_id=vod79238-000430M001
 第431集 縣市版圖大洗牌！洋流連動2028？雲林拚戰到最後！花蓮傅家跌跤？民眾黨野心大開？蔣藍白合後果？,http://localhost:5000/ofiii209/index.m3u8?episode_id=vod79238-000431M001
@@ -2049,6 +2048,7 @@ Clevatess Ⅱ-魔獸之王與虛假的勇者傳承-,http://localhost:5000/ofiii9
 第435集 洋流小水滴被抹黑！紅藍聯手圍堵沈？蔣陽傘走機械風？藍補選鄭盧派內鬥？,http://localhost:5000/ofiii209/index.m3u8?episode_id=vod79238-000435M001
 第436集,http://localhost:5000/ofiii209/index.m3u8?episode_id=vod79238-000436M001
 第437集,http://localhost:5000/ofiii209/index.m3u8?episode_id=vod79238-000437M001
+第438集,http://localhost:5000/ofiii209/index.m3u8?episode_id=vod79238-000438M001
 台灣真善美,#genre#
 第563集 有機村泥火山豆腐,http://localhost:5000/ofiii241/index.m3u8?episode_id=vod14686-000563M001
 第564集 古法日曬的蓮藕粉,http://localhost:5000/ofiii241/index.m3u8?episode_id=vod14686-000564M001
@@ -3870,11 +3870,9 @@ TVSP,http://localhost:5000/ofiii162/index.m3u8?episode_id=vod62481-019001M001
 第99集,http://localhost:5000/ofiii199/index.m3u8?episode_id=vod11066-000099M001
 第100集,http://localhost:5000/ofiii199/index.m3u8?episode_id=vod11066-000100M001
 掏掏新聞,#genre#
-大雲時堂-第337集 情人哏裡出西施,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod51575-000337M001
-2026大車拚-第48集,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod83720-000048M001
-人生從此不一樣-第10集 第十集,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod57381-000010M001
 大大平評理-第457集 川普成黃仁勳救命恩人！輝達對台灣態度恐大轉彎？,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod69896-000457M001
 大雲時堂-第333集 脫胎換骨的新雲林,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod51575-000333M001
+2026大車拚-第48集,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod83720-000048M001
 健康紅燈區-第10集 一咳就漏尿?別當正常老化,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod86039-000010M001
 大大平評理-第456集 選前之夜喊停設局蔣萬安？郭正亮：民進黨放生沈伯洋！,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod69896-000456M001
 大雲時堂-第332集,http://localhost:5000/ofiii50/index.m3u8?episode_id=vod51575-000332M001
@@ -5642,17 +5640,13 @@ ECO L!VE CONCERT 少女時代 太妍,http://localhost:5000/ofiii91/index.m3u8?ep
 秘境不思溢4-第16集 日本：日本美食之都大阪 體驗茶道文化,http://localhost:5000/ofiii248/index.m3u8?episode_id=vod20116-040016M001
 空中英語教室HD頻道,#genre#
 空中英語教室-第1207集 What's in the Box?  盒子裡到底有什麼？,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34440-261207M001
-Info Cloud-第1114集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34558-241114M001
+Info Cloud-第1115集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34558-241115M001
 大家說英語-第1207集 Warm Clothes for Winter  冬日保暖衣物（上）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261207M001
-Calendar Phrase-第710集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34548-200710M001
+Calendar Phrase-第713集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34548-200713M001
 空中英語教室-第1208集 Declutter Your Digital World  數位斷捨離（上）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34440-261208M001
 大家說英語-第1208集 Warm Clothes for Winter  冬日保暖衣物（下）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261208M001
-空中英語教室-第1204集 Celebrate the Season in Vancouver British Columbia  在溫哥華過聖誕（下）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34440-261204M001
-大家說英語-第1205集 Saturday Review本週課程複習,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261205M001
 空中英語教室-第1209集 Declutter Your Digital World  數位斷捨離（下）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34440-261209M001
-Info Cloud-第1115集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34558-241115M001
 大家說英語-第1209集 The Surprise Lunch  驚喜午餐風波,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261209M001
-Calendar Phrase-第713集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34548-200713M001
 空中英語教室-第1210集 Hibernation: More Than a Long Sleep  冬眠：不只是睡上一覺（上）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34440-261210M001
 Info Cloud-第1116集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34558-241116M001
 大家說英語-第1210集 Let’s Visit a Museum!  我們去博物館吧！（上）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261210M001
@@ -5670,6 +5664,10 @@ Calendar Phrase-第717集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vo
 Info Cloud-第1121集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34558-241121M001
 大家說英語-第1214集 Can I Go Outside Now?  我現在可以出去玩了嗎？,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261214M001
 Calendar Phrase-第720集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34548-200720M001
+空中英語教室-第1215集 Your Best Skin Starts Here  好膚質養成術（下）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34440-261215M001
+Info Cloud-第1122集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34558-241122M001
+大家說英語-第1215集 Amazing Hot Springs  神奇的溫泉（上）,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34441-261215M001
+Calendar Phrase-第721集,http://localhost:5000/ofiii16/index.m3u8?episode_id=vod34548-200721M001
 第1財經,#genre#
 鉅亨加密世界-第240集 聯準會決議撞上科技巨頭財報！超級變盤週？！,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod50513-000240M001
 財經皓角-第305集 通膨風暴再起 美股怕什麼？,http://localhost:5000/ofiii64/index.m3u8?episode_id=vod40896-000305M001
