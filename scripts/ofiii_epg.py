@@ -1,3 +1,10 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+歐飛電視 (OFIII) EPG 節目表抓取工具
+頻道清單改為從官方 API 動態取得，不再硬編碼。
+"""
+
 import os
 import sys
 import json
@@ -17,11 +24,16 @@ HEADERS = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
 }
 
+# 官方頻道清單 API
+LINEUP_API = "https://cdi.ofiii.com/ofiii_cdi/content/epg/lineup?device_type=pc"
+
+
 def human_like_delay(min_seconds=1, max_seconds=5):
     """人類仿真延遲"""
     delay = random.uniform(min_seconds, max_seconds)
     print(f"⏱️ 隨機延遲 {delay:.2f}秒")
     time.sleep(delay)
+
 
 def human_like_typing_effect(text, delay=0.03):
     """人類仿真打字效果"""
@@ -30,24 +42,62 @@ def human_like_typing_effect(text, delay=0.03):
         time.sleep(delay)
     print()
 
-def parse_channel_list():
-    """解析頻道清單檔案內容（硬編碼部分頻道 + 大量自動生成 ofiii 頻道）"""
-    other_channels = [
-        "4gtv-4gtv009", "4gtv-4gtv040", "4gtv-4gtv041", "4gtv-4gtv052",
-        "4gtv-4gtv074", "4gtv-4gtv084", "4gtv-4gtv085", "4gtv-4gtv076",
-        "4gtv-4gtv102", "4gtv-4gtv103", "4gtv-4gtv104", "4gtv-4gtv156",
-        "4gtv-4gtv158", "litv-ftv16", "litv-ftv17", "litv-xinchuang01",
-        "litv-xinchuang02", "litv-xinchuang03", "litv-xinchuang11",
-        "litv-xinchuang12", "litv-longturn14", "litv-xinchuang18",
-        "litv-xinchuang19", "litv-xinchuang20", "litv-xinchuang21",
-        "litv-xinchuang22", "iNEWS", "daystar", "setnews"
-    ]
-    ofiii_channels = [f"ofiii{i}" for i in range(13, 256)]
-    channel_list = other_channels + ofiii_channels
-    print(f"📡 總共 {len(channel_list)} 個頻道")
-    print(f"   - 非ofiii頻道: {len(other_channels)} 個")
-    print(f"   - ofiii頻道: {len(ofiii_channels)} 個 (ofiii13~ofiii255)")
-    return channel_list
+
+def parse_channel_list(max_retries=3):
+    """
+    從官方 API 動態取得頻道清單（cdnCode），不再硬編碼。
+    API: https://cdi.ofiii.com/ofiii_cdi/content/epg/lineup?device_type=pc
+    """
+    print(f"📡 正在從官方 API 取得頻道清單...")
+    print(f"   URL: {LINEUP_API}")
+
+    for attempt in range(max_retries):
+        try:
+            if attempt > 0:
+                wait = random.uniform(1, 3) * attempt
+                print(f"   ⏳ 重試 {attempt+1}/{max_retries}，等待 {wait:.1f}s")
+                time.sleep(wait)
+
+            response = requests.get(LINEUP_API, headers=HEADERS, timeout=30)
+            response.raise_for_status()
+            data = response.json()
+
+            if not isinstance(data, list) or len(data) == 0:
+                print(f"   ⚠️ API 回傳格式異常或為空")
+                continue
+
+            # 提取所有有效的 cdnCode
+            channel_list = []
+            seen = set()
+            for item in data:
+                cdn_code = item.get('cdnCode')
+                if cdn_code and cdn_code not in seen:
+                    seen.add(cdn_code)
+                    channel_list.append(cdn_code)
+
+            if not channel_list:
+                print(f"   ⚠️ 未能解析出任何頻道 ID")
+                continue
+
+            # 統計分類
+            ofiii_count = sum(1 for c in channel_list if c.startswith('ofiii'))
+            other_count = len(channel_list) - ofiii_count
+
+            print(f"✅ 成功取得 {len(channel_list)} 個頻道")
+            print(f"   - 非ofiii頻道: {other_count} 個")
+            print(f"   - ofiii頻道: {ofiii_count} 個")
+            return channel_list
+
+        except requests.RequestException as e:
+            print(f"   ⚠️ 請求失敗 (嘗試 {attempt+1}/{max_retries}): {e}")
+        except json.JSONDecodeError as e:
+            print(f"   ⚠️ JSON 解析失敗 (嘗試 {attempt+1}/{max_retries}): {e}")
+        except Exception as e:
+            print(f"   ⚠️ 未知錯誤 (嘗試 {attempt+1}/{max_retries}): {e}")
+
+    print("❌ 無法從 API 取得頻道清單，程式終止")
+    return []
+
 
 def fetch_epg_data(channel_id, max_retries=1):
     """獲取指定頻道的電視節目表數據（解析 __NEXT_DATA__ JSON）"""
@@ -82,11 +132,13 @@ def fetch_epg_data(channel_id, max_retries=1):
     print(f"   ❌ 無法獲取 電視節目表 數據: {channel_id}")
     return None
 
+
 def parse_timestamp(ts):
     """處理秒或毫秒的 Unix 時間戳，返回秒級 float"""
     if ts > 9999999999:  # 大於 10^10 視為毫秒
         return ts / 1000.0
     return float(ts)
+
 
 def parse_schedule_data(json_data, channel_id):
     """解析直播頻道的 schedule 資料"""
@@ -120,6 +172,7 @@ def parse_schedule_data(json_data, channel_id):
     except Exception as e:
         print(f"   ❌ 解析直播節目表失敗: {str(e)}")
     return programs
+
 
 def parse_playout_schedule_data(json_data, channel_id):
     """解析排程點播頻道的 vodChannelSchedule，節目已有確切 startTime / endTime"""
@@ -159,6 +212,7 @@ def parse_playout_schedule_data(json_data, channel_id):
     except Exception as e:
         print(f"   ❌ 解析排程點播節目表失敗: {str(e)}")
     return programs
+
 
 def parse_vod_schedule_data(json_data, channel_id):
     """解析動態輪播點播頻道的 vodChannelSchedule，根據當前時間計算相對時間"""
@@ -215,6 +269,7 @@ def parse_vod_schedule_data(json_data, channel_id):
         print(f"   ❌ 解析動態點播節目表失敗: {str(e)}")
     return programs
 
+
 def parse_epg_data(json_data, channel_id):
     """分派給正確的解析器（直播 / 排程點播 / 動態點播）"""
     if not json_data:
@@ -244,6 +299,7 @@ def parse_epg_data(json_data, channel_id):
         print(f"   ❌ 判斷頻道類型失敗: {str(e)}")
         return []
 
+
 def get_channel_info(json_data, channel_id):
     """提取頻道資訊，logo 新舊格式相容，introduction 可能為 null"""
     if not json_data:
@@ -272,6 +328,7 @@ def get_channel_info(json_data, channel_id):
     except Exception as e:
         print(f"   ❌ 提取頻道信息失敗: {channel_id}, {str(e)}")
         return None
+
 
 def get_ofiii_epg():
     """主流程：獲取所有頻道的節目表"""
@@ -319,6 +376,7 @@ def get_ofiii_epg():
         print(f"   ... 還有 {len(channel_counts) - 10} 個頻道")
     print("=" * 50)
     return all_channels_info, all_programs
+
 
 def generate_xmltv(channels_info, programs, output_file="ofiii.xml"):
     """生成 XMLTV 格式的 EPG 檔案"""
@@ -378,6 +436,7 @@ def generate_xmltv(channels_info, programs, output_file="ofiii.xml"):
         print(f"❌ 儲存XML檔案失敗: {str(e)}")
         return False
 
+
 def generate_json_file(channels_info, output_file="ofiii.json"):
     """生成 JSON 格式的頻道資訊備份"""
     print(f"\n📄 生成JSON檔案: {output_file}")
@@ -392,6 +451,7 @@ def generate_json_file(channels_info, output_file="ofiii.json"):
     except Exception as e:
         print(f"❌ 儲存JSON檔案失敗: {str(e)}")
         return False
+
 
 def main():
     parser = argparse.ArgumentParser(description='歐飛電視節目表')
@@ -418,6 +478,7 @@ def main():
         import traceback
         traceback.print_exc()
         sys.exit(1)
+
 
 if __name__ == "__main__":
     main()
