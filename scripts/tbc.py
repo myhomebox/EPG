@@ -129,7 +129,7 @@ async def get_channels_tbc():
     channels = []
     try:
         session = create_retry_session()
-        init_url = "https://www.tbc.net.tw/EPG/Epg/IndexV2/0/1"
+        init_url = "https://www.tbc.net.tw/EPG/Epg/IndexV2"
         response = await fetch_url(session, init_url, timeout=10)
         response.encoding = "utf-8"
         soup = bs(response.text, "html.parser")
