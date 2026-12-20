@@ -36,22 +36,27 @@ os.makedirs(OUTPUT_DIR, exist_ok=True)
 PROXIES = {}
 
 http_proxy = os.environ.get("HTTP_PROXY")
-if http_proxy:
-    PROXIES["http"] = http_proxy
-
 https_proxy = os.environ.get("HTTPS_PROXY")
-if https_proxy:
-    PROXIES["https"] = https_proxy
-elif http_proxy and not https_proxy:
-    PROXIES["https"] = http_proxy
-
 socks5_proxy = os.environ.get("SOCKS5_PROXY")
-if socks5_proxy:
-    PROXIES["socks5"] = socks5_proxy
-    PROXIES["socks5h"] = socks5_proxy
 
-if PROXIES:
-    logger.info(f"使用代理: {PROXIES}")
+if socks5_proxy:
+    # 優先使用 SOCKS5，建議用 socks5h（讓 DNS 也走代理）
+    if not socks5_proxy.startswith(("socks5://", "socks5h://")):
+        socks5_proxy = f"socks5h://{socks5_proxy}"
+    elif socks5_proxy.startswith("socks5://"):
+        socks5_proxy = socks5_proxy.replace("socks5://", "socks5h://", 1)
+
+    PROXIES["http"] = socks5_proxy
+    PROXIES["https"] = socks5_proxy
+    logger.info(f"使用 SOCKS5 代理: {socks5_proxy}")
+elif http_proxy or https_proxy:
+    if http_proxy:
+        PROXIES["http"] = http_proxy
+    if https_proxy:
+        PROXIES["https"] = https_proxy
+    elif http_proxy:
+        PROXIES["https"] = http_proxy
+    logger.info(f"使用 HTTP/HTTPS 代理: {PROXIES}")
 else:
     logger.info("未設定代理環境變數，使用直連")
 
