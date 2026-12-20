@@ -21,12 +21,12 @@ jobs:
         run: |
           pip install requests beautifulsoup4 pytz loguru urllib3
           # 若需要 SOCKS5 代理，請取消下面註解
-          # pip install 'requests[socks]'
+          pip install 'requests[socks]'
 
       - name: 執行 EPG 抓取腳本
         env:
-          HTTP_PROXY: ${{ secrets.HTTP_PROXY }}
-          HTTPS_PROXY: ${{ secrets.HTTPS_PROXY }}
+          # HTTP_PROXY: ${{ secrets.HTTP_PROXY }}
+          # HTTPS_PROXY: ${{ secrets.HTTPS_PROXY }}
           SOCKS5_PROXY: ${{ secrets.SOCKS5_PROXY }}
           OUTPUT_DIR: ./output      # 相對於工作空間的目錄
         run: python scripts/tbc.py
