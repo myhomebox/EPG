@@ -167,7 +167,7 @@ async def get_channels_tbc():
 @async_retry(max_retries=RETRY_COUNT)
 async def get_epgs_tbc(channel_id, date_str, channel_name):
     """獲取指定頻道和日期的節目表（已套用重試）"""
-    url = f"https://www.tbc.net.tw/EPG/epg/ChannelV2?channelId={channel_id}"
+    url = f"https://www.tbc.net.tw/EPG/Epg/ChannelV2?channelId={channel_id}"
     programs = []
     special_channel_ids = [str(i) for i in range(404, 421)]
 
