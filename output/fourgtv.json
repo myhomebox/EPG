@@ -202,12 +202,12 @@
       "fdLIKE_BEG_DATE": null,
       "fcLIKE": false,
       "fcRISTRICT": false,
-      "fsEXPIRE_DATE": "",
+      "fsEXPIRE_DATE": "2027/01/01 00:00:00",
       "fnGRADED": 0,
       "fsVENDOR": "中視",
       "fsDESCRIPTION": "免費看中視，鎖定中視，無論是爆笑實境秀、華麗歌舞綜藝，還是膾炙人口的經典好戲，這裡通通有！滿足一家大小的收視需求，是客廳裡笑聲的來源。收視冠軍《飢餓遊戲》與豪華音樂秀《綜藝一級棒》免費看，歡樂綜藝不間斷。",
       "fsSCHEDULE_DATE": null,
-      "fnORDER": 2
+      "fnORDER": 99
     },
     {
       "fnID": 6,
@@ -1562,12 +1562,12 @@
       "fdLIKE_BEG_DATE": null,
       "fcLIKE": false,
       "fcRISTRICT": false,
-      "fsEXPIRE_DATE": "",
+      "fsEXPIRE_DATE": "2027/01/01 00:00:00",
       "fnGRADED": 0,
       "fsVENDOR": "中視",
       "fsDESCRIPTION": "不只是新聞，更是您看世界的窗口！中視新聞台提供24小時即時資訊，擁有資深主播群與強大的國際新聞編譯團隊。從國內政經局勢到國際地緣政治，我們不只給您快訊，更給您看懂局勢的深度觀點。\r\n《24H 即時新聞》： 重大突發、氣象風災、選戰開票，第一手畫面零時差放送。\r\n《庶民大頭家》： 最接地氣的政論節目，聽見基層聲音，剖析政策利弊。\r\n《國際現場》： 深入淺出的國際局勢分析，讓您的視野與世界同步。",
       "fsSCHEDULE_DATE": null,
-      "fnORDER": 29
+      "fnORDER": 99
     },
     {
       "fnID": 283,
