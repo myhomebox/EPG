@@ -2512,7 +2512,7 @@
       "fsPICTURE_LOGO": null,
       "fsLOGO_PC": "https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/pc/4gtv-live088.png",
       "fsLOGO_MOBILE": "https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/4gtv-live088.png",
-      "fcOVERSEAS": false,
+      "fcOVERSEAS": true,
       "lstEXCEPT_COUNTRY": [
         ""
       ],
